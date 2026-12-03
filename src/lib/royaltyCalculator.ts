@@ -308,12 +308,9 @@ function calculatePriorityCharacteristics(
 
     if (characteristicsWithValues.length === 0) return false;
 
-    return characteristicsWithValues.some(([characteristic, values]) => {
-      return artist.songs.some(song => {
-        const songValue = (song as any)[characteristic];
-        return values.includes(songValue);
-      });
-    });
+    return characteristicsWithValues.every(([char, vals]) =>
+      artist.songs.some(song => vals.includes((song as any)[char]))
+    );
   };
 
   const priorityArtists = artistData.filter(matchesCharacteristics);
