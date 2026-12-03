@@ -19,6 +19,7 @@ export default function App() {
   const [artistStats, setArtistStats] = useState<ArtistStats[]>([]);
   const [totalPlatformPlays, setTotalPlatformPlays] = useState<number>(0);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState<string | null>(null);
 
   const [allocationOption, setAllocationOption] = useState<AllocationOption>({
     type: 'user_centric',
@@ -66,7 +67,10 @@ export default function App() {
       .select('*')
       .order('username');
 
-    if (data && !error) {
+    if (error) {
+      console.error('Failed to load listeners:', error.message);
+      setLoadError('Could not connect to the music database. Please try refreshing the page.');
+    } else if (data) {
       setListeners(data);
       if (data.length > 0) {
         setSelectedListener(data[0]);
@@ -166,6 +170,17 @@ export default function App() {
     return (
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center">
         <div className="text-xl text-slate-600">Loading...</div>
+      </div>
+    );
+  }
+
+  if (loadError) {
+    return (
+      <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center">
+        <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-8 max-w-md text-center">
+          <h1 className="text-xl font-bold text-slate-900 mb-2">Connection Problem</h1>
+          <p className="text-slate-600">{loadError}</p>
+        </div>
       </div>
     );
   }
