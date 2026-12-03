@@ -2,25 +2,29 @@
 
 ## Product intent & audience
 
-- Music royalty tracking/engine app: shows artists (500), listeners (1,000), and play records (~876k), with a listener selector, play counts, and a payout table.
-- Backend: Supabase; connection credentials supplied via `.env` (Vite), which had been missing and was restored.
+- Music royalty tracking/payout app: shows artists (500), listeners (1,000), play records (~876k), listener selector, play counts, and a payout table.
+- Core feature: "Priority Music Traits Splits Model" — users pick traits; songs matching picks get priority payouts, with an "X of Y artists match" counter.
+- Backend: Supabase; credentials via `.env` (Vite).
 
 ## Brand personality & voice
 
-- Data-driven, production-quality tooling feel; error states should be plain and reassuring (e.g., "Connection Problem" message with refresh guidance).
+- Data-driven, production-quality tooling feel; error states plain and reassuring (e.g., "Connection Problem" with refresh guidance).
 
 ## Visual design & UX direction
 
-- Loading UX should never hang silently: show clear, actionable error states when data fetching or connection fails (pattern established after the "endless Loading…" bug).
-- UI stack: JSX + Tailwind CSS, React hooks, lucide-react for icons/logos (see `.bolt/prompt` for authoritative global instructions).
+- Traits UI pattern: grouped subcategories of selectable pills (e.g., new "Human vs. AI Authorship" section alongside other trait groups).
+- Loading UX must never hang silently: show clear, actionable error states on fetch/connection failure (pattern from the "endless Loading…" bug).
+- Stack note: JSX + Tailwind, React hooks, lucide-react icons (see `.bolt/prompt`).
 
 ## Decisions, constraints & rationale
 
-- Stack: Vite + React (JSX), Tailwind, lucide-react; avoid installing extra UI/icon/theme packages unless required.
-- Supabase is the sole data layer; env vars must be present in `.env` at build/run time or the app fails fast.
-- Prefer graceful failure: catch connection errors, render an explicit error screen rather than an indefinite spinner.
+- Stack: Vite + React (JSX), Tailwind, lucide-react; no extra UI/icon/theme packages unless required.
+- Supabase is the sole data layer; missing `.env` fails fast.
+- Traits must be added in two places: the traits list in the app AND per-song values in the database (matching requires real data).
+- "Human vs. AI Authorship" trait seeded across songs with assumed mix: ~50% human, 30% AI, 20% hybrid (adjustable).
+- Graceful failure: catch connection errors, render explicit error screen instead of indefinite spinner.
 
 ## Open questions & assumptions
 
-- Assumes public read access in Supabase is intentionally open (verified as allowed for all reads).
-- Whether any admin/auth flows or write operations will be added later is unknown.
+- Trait-match payout logic lives in the app; song trait data distribution may need adjustment if the seeded mix is wrong.
+- Assumes public read access in Supabase is intentional; no known auth/admin/write flows yet.

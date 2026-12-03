@@ -38,6 +38,7 @@ export default function App() {
     geography: ['US', 'UK', 'Canada', 'Europe', 'Asia', 'Latin America', 'Australia', 'Global'],
     lead_instrument: ['Guitar', 'Piano', 'Synth', 'Drums', 'Violin', 'Bass', 'Vocals', 'Saxophone'],
     theme: ['Love', 'Party', 'Introspective', 'Political', 'Nature', 'Urban Life', 'Heartbreak', 'Celebration'],
+    authorship: ['100% AI Generated', 'Hybrid Human / AI Generated', '100% Human Generated'],
   };
 
   useEffect(() => {
