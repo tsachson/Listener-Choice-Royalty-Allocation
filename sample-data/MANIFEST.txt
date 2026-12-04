@@ -1,0 +1,28 @@
+SAMPLE DATA MANIFEST
+====================
+Exported: December 4, 2026, from the live Supabase PostgreSQL database.
+
+Each CSV contains the FIRST 100 ROWS of its table as a representative sample;
+a header comment line records the exact live row count at export time.
+
+Table                  | Live rows | Sampled | Notes
+-----------------------|-----------|---------|------------------------------------------
+listeners              |     1,000 |     100 | Demo listener profiles, subscription fees
+artists                |       500 |     100 | Artist metadata
+songs                  |       500 |     100 | Includes all 6 trait columns (genre,
+                       |           |         | vocalist_gender, geography, lead_instrument,
+                       |           |         | theme, authorship)
+plays                  |   976,451 |     100 | Individual play events; full set excluded
+                       |           |         | for size (~876K+ plays referenced in docs)
+listener_preferences   |         0 |       0 | Empty at export; rows appear when a user
+                       |           |         | designates priority artists in the app
+
+Notes:
+- Play counts in the UI are aggregates over the `plays` table. The application
+  reads aggregates via SQL functions (see supabase/migrations/), never the raw
+  rows, so the sample is sufficient to illustrate the data shape.
+- The full dataset is regenerable with `npm run seed:simple` or `npm run seed`
+  against a fresh Supabase project (see TECHNICAL_DOCUMENTATION.md, Section 8).
+- listener_preferences.csv is header-only because no listener had designated
+  priority artists at export time. The schema is: listener_id (uuid),
+  priority_artist_ids (uuid array), updated_at (timestamptz).

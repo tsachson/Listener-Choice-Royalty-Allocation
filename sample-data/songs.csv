@@ -1,0 +1,102 @@
+# table: songs | total rows in live database: 500 | sample: first 100 rows
+id,title,artist_id,genre,release_year,vocalist_gender,geography,lead_instrument,theme,authorship
+00ba39af-bcf1-4bef-a4a8-3f513afc73a5,We Built This City,7502e7c8-0266-4ab6-937c-48e3327eb8e4,Folk,2020,Female Vocals,Canada,Guitar,Love,100% Human Generated
+00def0e8-a996-4f38-8024-f0cce61e4df2,A Hard Day's Night,7660c0da-bf45-40e1-9783-37265e0a3b2d,Country,1980,Mixed Vocals,Latin America,Violin,Nature,100% Human Generated
+00ea4b8a-78d4-40ce-9e60-97ff5b543c7f,The Long & Winding Road,e4680677-1e83-45da-ba54-36d8a37da457,Rock,1982,Female Vocals,Global,Saxophone,Love,100% Human Generated
+00fe385a-3370-475a-af95-ba27336f974f,Black Velvet,2af1e15b-e4d7-4b1a-b61c-90634815aac2,Rock,1979,Female Vocals,Europe,Violin,Political,100% Human Generated
+01236f7a-d15b-4207-8b6a-b8d71af9f82e,Mrs Robinson,73cbb2b0-0ba6-4244-96bf-e53f24019749,Indie,1983,Mixed Vocals,UK,Drums,Nature,100% AI Generated
+42cb7303-79d3-4980-8550-3087f4564372,Wipe Out,ac331425-420b-40ff-be80-debe1ae407c3,Country,1980,Female Vocals,Asia,Bass,Love,100% Human Generated
+015e8d71-0ccb-4e0f-a05e-898f42ecc571,Mrs Brown You've Got a Lovely Daughter,8e9f1495-938b-4daa-9f34-6a4408cf79af,Indie,2011,Mixed Vocals,UK,Synth,Party,100% AI Generated
+017e746c-acb4-4cd8-b827-19f725afb1f1,Sweet Soul Music,9954a12c-349e-4029-ba4e-3576a0cdef0a,R&B,2013,Male Vocals,Asia,Guitar,Heartbreak,100% AI Generated
+01ab2160-ca73-44d1-b9bc-ff645edadfc0,In the Year 2525 (Exordium & Terminus),2312ed95-013b-4446-ad79-7a9c1e7805bf,Pop,1960,Mixed Vocals,Europe,Synth,Love,Hybrid Human / AI Generated
+01fd7912-16bd-4098-9731-8db9a73cce0a,Play That Funky Music,93a76614-1f33-4ac1-be6a-62e7c98ddda9,Indie,1964,Instrumental,Latin America,Violin,Heartbreak,Hybrid Human / AI Generated
+02082189-5390-40e2-a532-bd03462973a1,"Can't Get Enough of Your Love, Babe",633980ea-4cb2-4924-904c-96e0826a8c3b,Hip-Hop,1997,Mixed Vocals,Asia,Drums,Urban Life,100% Human Generated
+0339eb87-5aaa-48fd-94c1-9ad047e82570,Let's Hear it For the Boy,68a44411-6e8f-44ba-be39-b25643a615a5,Jazz,2015,Female Vocals,Australia,Bass,Introspective,100% Human Generated
+0451115b-d8e4-43d8-812b-340dd333cad6,Tiger Rag,de06b435-885b-4a17-8997-7d80e8fff3bb,Indie,1994,Female Vocals,UK,Drums,Political,100% Human Generated
+0455a1e4-2911-4405-9f1e-f5bc4d74800c,Every Breath You Take,0fae3b94-d77c-4989-a4d8-bc1e046843e2,Indie,2022,Mixed Vocals,Australia,Bass,Heartbreak,100% Human Generated
+04c1ea2d-4642-48b9-aecb-bd73d7a80973,Turn! Turn! Turn! (To Everything There is a Season),9d014752-511e-472d-a48b-43e2a9e7145d,Rock,1960,Female Vocals,Latin America,Guitar,Celebration,100% Human Generated
+04d5eb39-98ac-4968-b84d-fa9ee348f379,Toxic,f0c111b9-e204-4c87-904c-48de36bc6374,Rock,1960,Instrumental,Asia,Drums,Love,100% AI Generated
+054cb4f1-0f4b-40ef-94b2-6e766f3a9d67,Nothing Compares 2 U,af95dab3-470e-40f4-9d2d-81076a84a27d,Rock,1969,Male Vocals,Canada,Guitar,Nature,100% AI Generated
+05f733dd-a82f-40b6-8ddb-caf715fb2d4a,Hound Dog,4830f636-9c3c-404a-9489-685e44c13cd3,Blues,1972,Mixed Vocals,Global,Saxophone,Urban Life,100% AI Generated
+06344e03-4990-4834-868f-615652ebec9d,Dreams,59bca73d-628f-4015-9a7b-3aed7a7d7cda,Jazz,1993,Instrumental,Asia,Bass,Love,Hybrid Human / AI Generated
+064d6a30-bd25-4e02-b04e-80292073edb2,Umbrella,3cc58185-aa5a-4f65-a8e0-76be98be7620,Rock,1992,Male Vocals,Europe,Vocals,Political,Hybrid Human / AI Generated
+06a13af6-d02c-4e38-9da0-a63a865b2527,Disturbia,306f8490-0542-4bcf-b8ee-aaf133663227,Jazz,1963,Mixed Vocals,UK,Bass,Political,100% Human Generated
+07187a4d-8fc4-4df2-95f0-0d74f59e3175,You Ain't Seen Nothin' Yet,1fe35704-8a3d-40e0-84ef-9bc6c2ff6c2d,R&B,2016,Female Vocals,UK,Bass,Love,100% Human Generated
+089aaa8a-8f77-4766-8caa-60338af74a9f,The End of the World,8a30f7a5-294c-488c-ad82-b62d4c63c2b1,Country,1985,Mixed Vocals,US,Guitar,Celebration,100% Human Generated
+091fc820-22d2-4044-b3a8-060649adaa2c,Cheek to Cheek,5d047930-a6b3-455b-a078-9f42c550bb44,Blues,2021,Female Vocals,UK,Vocals,Celebration,100% Human Generated
+0941da66-07d4-4c35-86d2-ed93eca68953,Wanted,41f5920e-d5ea-43c8-821a-43c2212709b6,Classical,1967,Female Vocals,UK,Piano,Celebration,100% Human Generated
+09a69192-8660-4924-bde4-00d4428998cb,Monday Monday,2d0dbcfa-3342-45ec-b72b-73f79189c916,Folk,2014,Female Vocals,UK,Vocals,Introspective,100% AI Generated
+09bc9275-2cf8-4364-8c2d-961f8f1f9e6a,In the Mood,0b6b92b2-e311-4f56-a48c-ad301c55823e,Indie,1971,Female Vocals,US,Piano,Political,100% AI Generated
+0a78a6af-669d-4d38-877a-bbc3e7dd3e35,I Get Around,30f73863-aa87-4f99-8f7a-f6ab0251fd7a,Metal,1971,Mixed Vocals,Asia,Saxophone,Celebration,100% AI Generated
+0adb0cef-fe06-467f-bb11-9ffe8afac9b0,Since U Been Gone,15fa6986-dcd6-48e5-9fd9-c005f366438c,Blues,2009,Instrumental,Asia,Vocals,Heartbreak,Hybrid Human / AI Generated
+0af336ae-7ac1-4088-9cf8-538c556ebb3d,Careless Whisper,cbb73aa9-d125-4201-be8a-f5c3046c5ddb,Classical,2010,Mixed Vocals,Latin America,Guitar,Nature,Hybrid Human / AI Generated
+0c289887-df3c-479b-bf76-2d60185c3f48,Hey There,a1392f5b-e1fa-4c6d-b277-ccaf945d3005,Indie,1983,Instrumental,UK,Piano,Urban Life,100% Human Generated
+0cc4a349-a4ba-4e94-86ed-a45b62bdd6b0,The Gypsy,fffdda45-5d0f-4558-a3a0-861feefae068,Country,2014,Male Vocals,Latin America,Piano,Political,100% Human Generated
+0d65c6fa-b528-459d-b62b-150d448feb8f,Escape (The Pina Colada Song),37897997-548e-4b52-ae19-5477faa77b6f,Pop,1988,Male Vocals,Global,Synth,Celebration,100% Human Generated
+0e853942-3282-4a13-8663-c621e58aaea1,I Want to Hold Your Hand,12973568-a0f1-4e36-8de1-39cddb10b282,Rock,1991,Male Vocals,UK,Bass,Nature,100% Human Generated
+0ee6093a-86a2-4df1-8b42-b3da31e16d38,Lola,6d7ebbb0-c73c-41e8-bf24-7372cc61c709,Electronic,1992,Mixed Vocals,Canada,Bass,Nature,100% Human Generated
+0ef53d2b-4242-4d60-b17e-dd7e7940219e,Let's Get it On,99a4ae6e-9eba-4d3e-a73f-ab66fbc5013f,Indie,1983,Mixed Vocals,Global,Piano,Heartbreak,100% AI Generated
+0f7d01cf-0a5e-4648-ba8f-0fae8851cfcf,I'll Be There,c18a34f4-01b6-47d8-8f67-06aeda0f8e88,Jazz,1965,Male Vocals,UK,Bass,Introspective,100% AI Generated
+0f9ef98b-5405-4012-a996-4657698ee5a4,Wishing Well,c48ae161-b5ec-4317-83b7-fd2d7f33991c,Blues,1981,Mixed Vocals,Australia,Synth,Nature,100% AI Generated
+11c6185c-8a9c-45e2-b96d-c7b64898d603,Take On Me,c80e67af-1338-4276-a24c-1ac0354cf31a,Classical,2008,Mixed Vocals,UK,Drums,Love,Hybrid Human / AI Generated
+11d2be75-dbff-4047-ba9e-e34aa18a15cf,Wipe Out,44f42c5b-ce88-43de-a032-40cb59519880,Jazz,2024,Male Vocals,US,Violin,Love,Hybrid Human / AI Generated
+12459f35-08ee-4f89-b2db-9b2f4941c64e,"Rudolph, the Red-Nosed Reindeer",c6cd2aeb-f9e8-415d-89ca-44cb130a026f,Folk,1991,Mixed Vocals,Latin America,Vocals,Heartbreak,100% Human Generated
+12c7f87a-3a88-47da-9b3c-072e0f3dc00f,Hard to Say I'm Sorry,7ce3c088-d686-43af-a1ee-92fa45779ddb,Folk,1971,Mixed Vocals,Asia,Vocals,Political,100% Human Generated
+1314fd40-747b-40e6-9fa9-a4b451e2cde2,My Prayer,77433e05-67d2-42fd-9f42-dfd60ea1fb19,Country,1975,Male Vocals,Europe,Guitar,Party,100% Human Generated
+132bed12-4bbc-4776-a152-57644bdf9b1b,Stormy Weather (Keeps Rainin' All the Time),1e96f74d-9fc3-47ef-a085-813daaee3a72,Hip-Hop,1995,Mixed Vocals,Australia,Drums,Urban Life,100% Human Generated
+13929b53-f17c-49d7-a97c-e9484183eebf,Want Ads,b11a9afd-aeb2-4a08-b884-5d9411d2fdbd,Folk,2007,Male Vocals,Canada,Violin,Urban Life,100% Human Generated
+13b00a2c-7886-49e9-a7f0-cf40b2185af2,A Tree in the Meadow,8f5b99ed-2977-4997-baa2-b169a10e6499,Electronic,1978,Instrumental,US,Bass,Introspective,100% AI Generated
+140ded99-f58c-4833-aafd-4d97b5fdc50f,The Way You Look Tonight,d2814ae1-f561-425f-91dc-b09ac1364bd0,Hip-Hop,1974,Mixed Vocals,Global,Drums,Nature,100% AI Generated
+15253250-b0ef-49e2-aace-d9ca0d56e623,Let Me Call You Sweetheart,6f266432-66af-4299-85c7-bd7ce65c3b1e,Folk,2012,Male Vocals,US,Piano,Party,100% AI Generated
+17580a39-3726-4f1d-ad1b-ed1e64aba9fb,Centerfold,ad4a42da-4302-4acc-b0fc-b2f35770cf26,Metal,1992,Female Vocals,US,Drums,Celebration,Hybrid Human / AI Generated
+175a104d-fc05-4f77-88cf-ffe551a14979,The First Time Ever I Saw Your Face,8331f417-eade-4180-85aa-e460900ab1f8,Hip-Hop,1960,Male Vocals,Asia,Bass,Celebration,Hybrid Human / AI Generated
+196926d4-4366-4952-a921-a0694ae5e7f1,Feel Good Inc,320f259d-5d6f-4a95-99f5-38aabd60a038,Folk,1976,Female Vocals,US,Piano,Love,100% Human Generated
+19cbdf97-f9b0-4d79-a56f-25e7065c53af,Buttons & Bows,d416303a-b940-4c78-bc5d-0e2c0a712a01,Hip-Hop,1977,Mixed Vocals,US,Drums,Party,100% Human Generated
+1aa3d04d-3af0-4341-94bd-23d80d073efe,Sh-Boom (Life Could Be a Dream),da3ddffc-8979-4a3f-991c-fe821370e29b,Pop,1989,Mixed Vocals,Australia,Guitar,Urban Life,100% Human Generated
+1ac7d8ce-dab6-4ff2-a79d-835483f0985e,Roll Over Beethoven,5f546904-ac94-428a-8314-887214df27ac,Metal,1971,Instrumental,Europe,Violin,Love,100% Human Generated
+1b15038b-6f46-4ca2-97e7-df1ac65adc7d,Ghostbusters,3e00e9a6-8351-4740-8cfa-2b2307ad5c1b,Country,1977,Mixed Vocals,Global,Bass,Political,100% Human Generated
+1b7ead5c-9818-466a-a591-76755783de26,Fame,9aa5cca3-7be7-48df-900d-7457e5f0e1d4,Indie,1994,Male Vocals,US,Drums,Celebration,100% AI Generated
+1be7096d-9024-491a-a31e-5874aef98b2f,Do You Love Me?,24d622b0-fee4-49c2-9dbf-b8bda0575405,Blues,1961,Male Vocals,Canada,Synth,Love,100% AI Generated
+1c90647c-670e-4bd7-a070-b6f6cdce3d7a,Sweet Home Alabama,317d95e6-43b8-4cb1-9bb6-c5f67a8e3155,Hip-Hop,1970,Female Vocals,Global,Synth,Political,100% AI Generated
+1d3213d9-fa97-4b33-b95c-77c0a84e1254,I Love Rock 'n' Roll,4c4fd893-4a3d-4c0e-b23a-790f28ff8230,Rock,1984,Mixed Vocals,US,Saxophone,Love,Hybrid Human / AI Generated
+1dbba764-3b4f-4106-8ac2-72fa5c3e12f4,How Deep is Your Love?,bff5fb0f-6d9d-4db3-96e4-38d466d07192,Metal,1968,Male Vocals,UK,Drums,Celebration,Hybrid Human / AI Generated
+1e1de2fc-760b-450f-b2e1-ebbe66f96f63,The Christmas Song (Chestnuts Roasting On An Open Fire),9fe89698-1126-4cda-9138-e2ded3754023,Indie,2001,Male Vocals,US,Bass,Political,100% Human Generated
+1e2631eb-600c-4b7d-ae25-218f07aac39b,Pennies From Heaven,39b714af-7a10-49ca-9c24-a79dca3024ae,Jazz,1961,Male Vocals,Asia,Violin,Celebration,100% Human Generated
+1e3b2a49-b16f-4926-9203-641d2228e2a3,Love Is Blue (L'Amour Est Bleu),23c100fe-a5ea-4df3-997d-4a270c0e7dc8,Country,2000,Female Vocals,Canada,Drums,Party,100% Human Generated
+1ef0b47e-44b0-496c-9af5-fb134a694928,Why Don't You Believe Me?,334a8229-7483-4afa-ac6a-fa93b1ddbb59,Pop,1969,Female Vocals,Latin America,Guitar,Party,100% Human Generated
+1f079eaf-3436-461b-b6bd-2ac1ffcf3698,Smoke On the Water,71402927-73aa-4d2b-8e04-f9cdd3ab32fe,Indie,2019,Male Vocals,Asia,Vocals,Party,100% Human Generated
+1f6a4db3-757a-46ef-9910-020c89a33636,Brandy (You're A Fine Girl),dc048c46-5853-4cf4-a0a9-cf5298252c11,Blues,1965,Male Vocals,Europe,Bass,Celebration,100% AI Generated
+1fb38f9e-24e2-4124-9d08-b2dda13cf812,Spinning Wheel,259bfe42-f8c7-482b-b299-35adac70348d,Electronic,1978,Mixed Vocals,Asia,Saxophone,Love,100% AI Generated
+1ff8aca4-ad9e-4f4f-b3c1-fa0a1dc460fb,One More Try,ec0f2058-acdc-4b5b-82bf-1ec25f87f876,Blues,1975,Instrumental,Latin America,Piano,Love,100% AI Generated
+200d6a9c-c4e1-4845-be02-6fa693cb1afb,You Sexy Thing,f5394f55-4ff5-4433-8938-cdde0208e879,R&B,1998,Mixed Vocals,Asia,Violin,Heartbreak,Hybrid Human / AI Generated
+20ad192e-422c-47c2-aea0-c4723a51dc25,Gimme Some Lovin',22a1e5ca-9143-45a2-87e7-d47153260def,R&B,1992,Female Vocals,Europe,Violin,Political,Hybrid Human / AI Generated
+21c4f691-f7e2-475a-9445-00e7c51d3804,Ode To Billie Joe,e841629d-49c6-4d47-b58e-be50903cc8e5,Rock,2024,Instrumental,Asia,Violin,Urban Life,100% Human Generated
+220ba560-50de-4848-9fa8-79732403f8fd,Stand By Me,693ab295-7130-4915-8550-79773a4868bd,Hip-Hop,1980,Female Vocals,Latin America,Guitar,Party,100% Human Generated
+238b2466-0be2-4234-a392-200d958fc1ba,Bye Bye Love,b631498e-8d35-49cb-b91d-629a5747d538,Indie,2009,Male Vocals,Canada,Violin,Political,100% Human Generated
+23bf6230-d209-48e2-b715-d7d0c0d01e97,It's All in the Game,8f362df4-08ae-4b84-bd60-3003f735c0cd,Hip-Hop,2006,Male Vocals,Australia,Violin,Urban Life,100% Human Generated
+23cb43b3-90e1-4725-9c78-d00593d9b847,Rosanna,e7ef9e18-a066-4a69-93d2-fdb6250d98fb,Rock,1976,Female Vocals,Australia,Piano,Urban Life,100% Human Generated
+23ffeb3d-a463-4b62-b034-8f556d2e3e90,Be My Baby,74c712f0-af43-4b60-84e1-b54342539100,Pop,1991,Instrumental,Europe,Vocals,Introspective,100% AI Generated
+2407461e-3a60-4ecb-a0a2-64de4d6af5cc,Auf Wiederseh'n Sweetheart,0eac9363-d14d-4e77-bf1b-5624d0e5ffba,Country,2000,Mixed Vocals,Australia,Saxophone,Introspective,100% AI Generated
+2453833d-7591-4417-80b9-e2840ae34ef7,Smooth,daccf2fd-6a27-4fed-ab03-b211f247e3e4,Rock,1960,Mixed Vocals,Canada,Bass,Celebration,100% AI Generated
+25534f85-bc80-4040-95ed-7d182e70eacb,Frenesi,f78b9b72-aca0-4087-becf-f8846ea511be,Electronic,1994,Instrumental,Latin America,Synth,Love,Hybrid Human / AI Generated
+25f89075-62dd-4ec7-ad01-15494ae2c5e3,Ghostbusters,28840a04-3ca1-4cd4-bc09-1a28451c91bb,Blues,1993,Male Vocals,Global,Vocals,Heartbreak,Hybrid Human / AI Generated
+267633e8-7527-45f5-849f-70c8ec1a0ce8,Stormy Weather (Keeps Rainin' All the Time),ac6202d5-a491-4ec7-a229-6ec829b1a328,Electronic,2013,Instrumental,Global,Violin,Political,100% Human Generated
+26bd4efd-51a6-4e47-9bb3-c3d5d5801330,Cry,8563a65c-766c-4a3d-b05c-952f5e9e4525,Classical,1979,Mixed Vocals,US,Drums,Introspective,100% Human Generated
+27d07061-0e52-489c-9318-2c55026ed7d4,Rock the Casbah,8650e438-4078-48dd-9348-0ac488bc14ff,Folk,1978,Instrumental,Latin America,Synth,Heartbreak,100% Human Generated
+28024490-c9c2-4030-bcb0-ffcdc040d0f2,How Will I Know,4eebb24d-c9e9-4a71-b4ce-44cf03ad90c0,Blues,1997,Female Vocals,Asia,Violin,Love,100% Human Generated
+2a036c92-35d6-4eb7-be36-ef10f7ee4619,Nobody Does it Better,dbc1ab94-614c-4b20-833a-687e27276598,Hip-Hop,1987,Mixed Vocals,Australia,Drums,Introspective,100% Human Generated
+2a606b40-b295-4156-889b-25d7dd1f6613,At Last,14231e9f-df8e-40ff-b8f7-6e2f89bcc38a,Folk,1981,Male Vocals,Latin America,Synth,Party,100% AI Generated
+2a97f7b1-a655-44c7-88de-03f6f9c63f0d,Vaya Con Dios (may God Be With You),5b75b010-f20a-4fcb-a1a8-a7795e95f1c8,Folk,2016,Male Vocals,Australia,Vocals,Love,100% AI Generated
+2ac2880d-1d64-4cce-b343-37d6f20042d3,Iris,ac601ec7-0b32-492c-a7db-cf4d6c5f9820,Metal,1987,Female Vocals,Australia,Guitar,Love,100% AI Generated
+2b231e45-b22e-4ea7-a53e-92af85a1aa5b,Jive Talkin',39345681-73da-483c-92ca-f8c9993d3159,Country,2012,Instrumental,Global,Saxophone,Love,Hybrid Human / AI Generated
+2b2342fc-f731-44d3-9cfa-515282ca83fb,Stardust,30c41078-4c0a-42a6-9b76-4d24eaa47f89,Rock,2023,Male Vocals,US,Violin,Urban Life,Hybrid Human / AI Generated
+2b63e330-55af-4b3d-ba54-c2c5c8df266a,Hero,b6dfc53f-63c8-499d-ab8b-88e0c2a4d538,Pop,2004,Mixed Vocals,US,Vocals,Introspective,100% Human Generated
+2ba70809-6791-4dba-a722-b84e87e6df3e,What a Fool Believes,ae931791-ac81-41a8-9d98-15360c8188a1,Metal,1977,Instrumental,US,Violin,Urban Life,100% Human Generated
+2bd945f1-6e72-490b-a9d0-e0c2b20fd712,(Ghost) Riders in the Sky,0cea4825-5f1e-4816-8168-a4c4be790943,Classical,2005,Mixed Vocals,Canada,Bass,Love,100% Human Generated
+2c482b6d-7156-4793-950a-917a621055d9,You Make Me Feel Like Dancing,b4ffbb2f-b89e-4817-9e09-0241084171ce,Hip-Hop,1978,Female Vocals,Latin America,Saxophone,Nature,100% Human Generated
+2ce98a3f-8296-46f9-a786-b630b46c3233,Don't Worry Be Happy,e4991f7d-4fac-454b-8171-6d3b4f0997eb,Pop,1970,Female Vocals,Europe,Piano,Urban Life,100% Human Generated
+2d15e438-a8b7-47d9-a0aa-1776c3db26e3,American Woman,40b631aa-f2c4-44af-8925-f77e454d39fd,Folk,2022,Mixed Vocals,Australia,Vocals,Party,100% AI Generated
+2da0ffb8-702c-4b91-95fe-077301ff2f27,Viva La Vida,3b73ce39-f721-41cd-b10b-21d8f5909fb1,Blues,2021,Mixed Vocals,US,Synth,Celebration,100% AI Generated
+2ddcc50f-a2ef-4e14-abf5-eafcbfa5c0c1,Miss You Much,f85da9e7-482d-497b-8693-e3da9f9416ea,Pop,1999,Mixed Vocals,UK,Piano,Love,100% AI Generated
+2e4be9bc-88af-4dcb-9598-afb7d1874d81,Superstar,5567f0c9-f22c-43ad-85a7-502f0d738176,Jazz,1995,Male Vocals,US,Vocals,Celebration,Hybrid Human / AI Generated
+2e6702c0-92c2-4957-a619-0a56167aff9d,Running Scared,0c1fc15f-b25e-481d-89e1-48cfb772537d,Jazz,2003,Female Vocals,Canada,Piano,Introspective,Hybrid Human / AI Generated
