@@ -13,6 +13,18 @@ interface ArtistStats {
   songs: any[];
 }
 
+const allocationOptions: Array<{
+  value: AllocationOption['type'];
+  label: string;
+  desc: string;
+}> = [
+  { value: 'user_centric', label: '100% User-Centric Model', desc: 'Listener\'s entire monthly subscription fee paid pro rata to artists streamed by listener' },
+  { value: 'pooled', label: '100% Pooled Model', desc: 'Listener\'s entire monthly subscription fee paid into platform wide royalty pool for pro rata distributions to all artists on platform' },
+  { value: 'hybrid', label: 'Hybrid Splits Model', desc: 'Mix of both User-Centric and Pooled Models' },
+  { value: 'priority_artists', label: 'Priority Artists Splits Model', desc: 'Pay selected artists first' },
+  { value: 'priority_characteristics', label: 'Priority Music Traits Splits Model', desc: 'Pay selected music characteristics first' },
+];
+
 export default function App() {
   const [listeners, setListeners] = useState<Listener[]>([]);
   const [selectedListener, setSelectedListener] = useState<Listener | null>(null);
@@ -324,29 +336,32 @@ export default function App() {
               <h2 className="text-xl font-bold text-slate-900">Listener's Monthly Allocation Method</h2>
 
               <div className="grid grid-cols-1 md:grid-cols-5 gap-3">
-                {[
-                  { value: 'user_centric', label: '100% User-Centric Model', desc: 'Listener\'s entire monthly subscription fee paid pro rata to artists streamed by listener' },
-                  { value: 'pooled', label: '100% Pooled Model', desc: 'Listener\'s entire monthly subscription fee paid into platform wide royalty pool for pro rata distributions to all artists on platform' },
-                  { value: 'hybrid', label: 'Hybrid Splits Model', desc: 'Mix of both User-Centric and Pooled Models' },
-                  { value: 'priority_artists', label: 'Priority Artists Splits Model', desc: 'Pay selected artists first' },
-                  { value: 'priority_characteristics', label: 'Priority Music Traits Splits Model', desc: 'Pay selected music characteristics first' },
-                ].map(option => {
-                  const getSummaryForOption = () => {
-                    if (!results) return null;
+                {allocationOptions.map(option => {
+                  const optionResults = artistStats.length > 0 && totalPlatformPlays > 0
+                    ? calculateRoyaltyPayouts(
+                        selectedListener.subscription_fee,
+                        artistStats,
+                        totalPlatformPlays,
+                        { ...allocationOption, type: option.value }
+                      )
+                    : null;
 
-                    const totalUserCentric = results.payouts.reduce((sum, p) => sum + p.user_centric_payout, 0);
-                    const totalPooled = results.payouts.reduce((sum, p) => sum + p.pooled_payout, 0);
+                  const getSummaryForOption = () => {
+                    if (!optionResults) return null;
+
+                    const totalUserCentric = optionResults.payouts.reduce((sum, p) => sum + p.user_centric_payout, 0);
+                    const totalPooled = optionResults.payouts.reduce((sum, p) => sum + p.pooled_payout, 0);
 
                     switch (option.value) {
                       case 'user_centric':
                         return (
                           <div className="text-xs text-slate-600 mt-2 pt-2 border-t border-slate-200">
                             <div className="space-y-0.5 mb-3">
-                              <div>User-Centric Payout to artists streamed by listener: <span className="font-bold text-green-600">${results.totalToListenedArtists.toFixed(2)}</span></div>
+                              <div>User-Centric Payout to artists streamed by listener: <span className="font-bold text-green-600">${optionResults.totalToListenedArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
-                                { value: results.totalToListenedArtists, color: '#16a34a' }
+                                { value: optionResults.totalToListenedArtists, color: '#16a34a' }
                               ]} />
                             </div>
                           </div>
@@ -355,13 +370,13 @@ export default function App() {
                         return (
                           <div className="text-xs text-slate-600 mt-2 pt-2 border-t border-slate-200">
                             <div className="space-y-0.5 mb-3">
-                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${results.totalToListenedArtists.toFixed(2)}</span></div>
-                              <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${results.totalToOtherArtists.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${optionResults.totalToListenedArtists.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${optionResults.totalToOtherArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
-                                { value: results.totalToListenedArtists, color: '#ca8a04' },
-                                { value: results.totalToOtherArtists, color: '#dc2626' }
+                                { value: optionResults.totalToListenedArtists, color: '#ca8a04' },
+                                { value: optionResults.totalToOtherArtists, color: '#dc2626' }
                               ]} />
                             </div>
                           </div>
@@ -372,57 +387,57 @@ export default function App() {
                             <div className="space-y-0.5 mb-3">
                               <div>User-Centric Payout to artists streamed by listener: <span className="font-bold text-green-600">${totalUserCentric.toFixed(2)}</span></div>
                               <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${totalPooled.toFixed(2)}</span></div>
-                              <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${results.totalToOtherArtists.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${optionResults.totalToOtherArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
                                 { value: totalUserCentric, color: '#16a34a' },
                                 { value: totalPooled, color: '#ca8a04' },
-                                { value: results.totalToOtherArtists, color: '#dc2626' }
+                                { value: optionResults.totalToOtherArtists, color: '#dc2626' }
                               ]} />
                             </div>
                           </div>
                         );
                       case 'priority_artists':
-                        const priorityArtistTotal = results.payouts.filter(p => p.is_priority).reduce((sum, p) => sum + p.total_payout, 0);
-                        const nonPriorityUserCentric = results.payouts.filter(p => !p.is_priority).reduce((sum, p) => sum + p.user_centric_payout, 0);
-                        const nonPriorityPooled = results.payouts.filter(p => !p.is_priority).reduce((sum, p) => sum + p.pooled_payout, 0);
+                        const priorityArtistTotal = optionResults.payouts.filter(p => p.is_priority).reduce((sum, p) => sum + p.total_payout, 0);
+                        const nonPriorityUserCentric = optionResults.payouts.filter(p => !p.is_priority).reduce((sum, p) => sum + p.user_centric_payout, 0);
+                        const nonPriorityPooled = optionResults.payouts.filter(p => !p.is_priority).reduce((sum, p) => sum + p.pooled_payout, 0);
                         return (
                           <div className="text-xs text-slate-600 mt-2 pt-2 border-t border-slate-200">
                             <div className="space-y-0.5 mb-3">
-                              <div>Priority Artists Payout: <span className="font-bold text-purple-600">${priorityArtistTotal.toFixed(2)}</span></div>
+                              <div>Priority Artists Payout: <span className="font-bold text-purple-600">${optionResults.priorityPayout.toFixed(2)}</span></div>
                               <div>User-Centric Payout to artists streamed by listener: <span className="font-bold text-green-600">${nonPriorityUserCentric.toFixed(2)}</span></div>
                               <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${nonPriorityPooled.toFixed(2)}</span></div>
-                              <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${results.totalToOtherArtists.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${optionResults.totalToOtherArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
                                 { value: priorityArtistTotal, color: '#9333ea' },
                                 { value: nonPriorityUserCentric, color: '#16a34a' },
                                 { value: nonPriorityPooled, color: '#ca8a04' },
-                                { value: results.totalToOtherArtists, color: '#dc2626' }
+                                { value: optionResults.totalToOtherArtists, color: '#dc2626' }
                               ]} />
                             </div>
                           </div>
                         );
                       case 'priority_characteristics':
-                        const priorityCharTotal = results.payouts.filter(p => p.is_priority).reduce((sum, p) => sum + p.total_payout, 0);
-                        const nonPriorityCharUserCentric = results.payouts.filter(p => !p.is_priority).reduce((sum, p) => sum + p.user_centric_payout, 0);
-                        const nonPriorityCharPooled = results.payouts.filter(p => !p.is_priority).reduce((sum, p) => sum + p.pooled_payout, 0);
+                        const priorityCharTotal = optionResults.payouts.filter(p => p.is_priority).reduce((sum, p) => sum + p.total_payout, 0);
+                        const nonPriorityCharUserCentric = optionResults.payouts.filter(p => !p.is_priority).reduce((sum, p) => sum + p.user_centric_payout, 0);
+                        const nonPriorityCharPooled = optionResults.payouts.filter(p => !p.is_priority).reduce((sum, p) => sum + p.pooled_payout, 0);
                         return (
                           <div className="text-xs text-slate-600 mt-2 pt-2 border-t border-slate-200">
                             <div className="space-y-0.5 mb-3">
-                              <div>Priority Traits Payout: <span className="font-bold text-purple-600">${priorityCharTotal.toFixed(2)}</span></div>
+                              <div>Priority Traits Payout: <span className="font-bold text-purple-600">${optionResults.priorityPayout.toFixed(2)}</span></div>
                               <div>User-Centric Payout to artists streamed by listener: <span className="font-bold text-green-600">${nonPriorityCharUserCentric.toFixed(2)}</span></div>
                               <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${nonPriorityCharPooled.toFixed(2)}</span></div>
-                              <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${results.totalToOtherArtists.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${optionResults.totalToOtherArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
                                 { value: priorityCharTotal, color: '#9333ea' },
                                 { value: nonPriorityCharUserCentric, color: '#16a34a' },
                                 { value: nonPriorityCharPooled, color: '#ca8a04' },
-                                { value: results.totalToOtherArtists, color: '#dc2626' }
+                                { value: optionResults.totalToOtherArtists, color: '#dc2626' }
                               ]} />
                             </div>
                           </div>
