@@ -18,6 +18,7 @@
 - Traits UI pattern: grouped subcategories of selectable pills (e.g., "Human vs. AI Authorship" section).
 - Model comparison UI: five cards displayed side by side; owner navigates/selects models right-to-left when validating.
 - Loading UX must never hang silently: show clear, actionable error states on fetch/connection failure.
+- Chart/payout color palette: User-Centric = green, Unstreamed artists = red, Pooled = medium blue (owner disliked prior brown/gold for pooled citations and pie slices; replaced across labels, cards, and all pie charts).
 
 ## Decisions, constraints & rationale
 
@@ -27,10 +28,11 @@
 - "Human vs. AI Authorship" trait seeded at ~50% human, 30% AI, 20% hybrid (adjustable).
 - Authorship trait stays multi-select: all three = "authorship doesn't matter"; two-select = "anything except pure AI."
 - Model semantics: pure User-Centric and Pooled models are fixed at 100% regardless of slider; slider applies only to Hybrid, Priority Artists, and Priority Traits.
-- **Resolved major display bug (confirmed via screenshots):** all five model cards were rendering the currently active model's numbers instead of each card's own calculation. Fix: each card's summary now computes independently from its own model. Slider affects only the three split models. App builds successfully after fix; shareable zip refreshed.
+- Resolved major display bug: each model card's summary must compute independently from its own model, not mirror the active model.
 - Graceful failure: catch connection errors, render explicit error screen instead of indefinite spinner.
-- Documentation artifacts that may need regeneration if missing from downloads: `TECHNICAL_DOCUMENTATION.md` (architecture, five models with formulas) and `sample-data/` CSV export.
+- Documentation artifacts that may need regeneration if missing from downloads: `TECHNICAL_DOCUMENTATION.md` and `sample-data/` CSV export.
 - Security hygiene: remove `.env` (live DB keys) before sharing zips externally; nothing else is sensitive.
+- Shareable zip/archive must be re-synced after visual or functional changes.
 
 ## Open questions & assumptions
 

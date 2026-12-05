@@ -370,12 +370,12 @@ export default function App() {
                         return (
                           <div className="text-xs text-slate-600 mt-2 pt-2 border-t border-slate-200">
                             <div className="space-y-0.5 mb-3">
-                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${optionResults.totalToListenedArtists.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-blue-600">${optionResults.totalToListenedArtists.toFixed(2)}</span></div>
                               <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${optionResults.totalToOtherArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
-                                { value: optionResults.totalToListenedArtists, color: '#ca8a04' },
+                                { value: optionResults.totalToListenedArtists, color: '#2563eb' },
                                 { value: optionResults.totalToOtherArtists, color: '#dc2626' }
                               ]} />
                             </div>
@@ -386,13 +386,13 @@ export default function App() {
                           <div className="text-xs text-slate-600 mt-2 pt-2 border-t border-slate-200">
                             <div className="space-y-0.5 mb-3">
                               <div>User-Centric Payout to artists streamed by listener: <span className="font-bold text-green-600">${totalUserCentric.toFixed(2)}</span></div>
-                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${totalPooled.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-blue-600">${totalPooled.toFixed(2)}</span></div>
                               <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${optionResults.totalToOtherArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
                                 { value: totalUserCentric, color: '#16a34a' },
-                                { value: totalPooled, color: '#ca8a04' },
+                                { value: totalPooled, color: '#2563eb' },
                                 { value: optionResults.totalToOtherArtists, color: '#dc2626' }
                               ]} />
                             </div>
@@ -407,14 +407,14 @@ export default function App() {
                             <div className="space-y-0.5 mb-3">
                               <div>Priority Artists Payout: <span className="font-bold text-purple-600">${optionResults.priorityPayout.toFixed(2)}</span></div>
                               <div>User-Centric Payout to artists streamed by listener: <span className="font-bold text-green-600">${nonPriorityUserCentric.toFixed(2)}</span></div>
-                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${nonPriorityPooled.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-blue-600">${nonPriorityPooled.toFixed(2)}</span></div>
                               <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${optionResults.totalToOtherArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
                                 { value: priorityArtistTotal, color: '#9333ea' },
                                 { value: nonPriorityUserCentric, color: '#16a34a' },
-                                { value: nonPriorityPooled, color: '#ca8a04' },
+                                { value: nonPriorityPooled, color: '#2563eb' },
                                 { value: optionResults.totalToOtherArtists, color: '#dc2626' }
                               ]} />
                             </div>
@@ -429,14 +429,14 @@ export default function App() {
                             <div className="space-y-0.5 mb-3">
                               <div>Priority Traits Payout: <span className="font-bold text-purple-600">${optionResults.priorityPayout.toFixed(2)}</span></div>
                               <div>User-Centric Payout to artists streamed by listener: <span className="font-bold text-green-600">${nonPriorityCharUserCentric.toFixed(2)}</span></div>
-                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-yellow-600">${nonPriorityCharPooled.toFixed(2)}</span></div>
+                              <div>Pooled Payout to artists streamed by listener: <span className="font-bold text-blue-600">${nonPriorityCharPooled.toFixed(2)}</span></div>
                               <div>Pooled Payout to artists NOT streamed by listener: <span className="font-bold text-red-600">${optionResults.totalToOtherArtists.toFixed(2)}</span></div>
                             </div>
                             <div className="flex items-end justify-center min-h-[140px]">
                               <PieChart slices={[
                                 { value: priorityCharTotal, color: '#9333ea' },
                                 { value: nonPriorityCharUserCentric, color: '#16a34a' },
-                                { value: nonPriorityCharPooled, color: '#ca8a04' },
+                                { value: nonPriorityCharPooled, color: '#2563eb' },
                                 { value: optionResults.totalToOtherArtists, color: '#dc2626' }
                               ]} />
                             </div>
