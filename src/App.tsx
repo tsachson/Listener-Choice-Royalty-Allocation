@@ -236,7 +236,7 @@ export default function App() {
           </div>
 
           <div className="text-center mt-4">
-            <p className="text-sm text-slate-600 mb-1">For complete background information on this Royalty Allocation Engine:</p>
+            <p className="text-sm text-slate-600 mb-1">For background information on this Royalty Allocation Engine:</p>
             <p className="text-sm">
               <a href="https://www.AgenticYears.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 hover:underline">
                 https://www.AgenticYears.com
