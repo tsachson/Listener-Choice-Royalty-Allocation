@@ -6,12 +6,14 @@
 - Core feature: "Priority Music Traits Splits Model" — users pick traits; songs matching picks get priority payouts, with an "X of Y artists match" counter.
 - Matching semantics: multi-select within a trait = "any of selected"; across traits = "all must match."
 - App implements/compares five allocation models: 100% User-Centric, 100% Pooled, Hybrid, Priority Artists, Priority Traits.
+- Marketing headline now reads: "Where **billions** of fans decide how their monthly subscription fees support the music they love" (upgraded from "the fans" — signals global/industry scale ambition).
 - Backend: Supabase; credentials via `.env` (Vite).
 - Legal/IP context: owner preparing patent disclosure via counsel; codebase serves as supporting material.
 
 ## Brand personality & voice
 
 - Data-driven, production-quality tooling feel; error states plain and reassuring (e.g., "Connection Problem" with refresh guidance).
+- Positioning language emphasizes massive scale ("billions of fans") rather than niche community framing.
 
 ## Visual design & UX direction
 
