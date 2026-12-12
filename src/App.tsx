@@ -206,7 +206,7 @@ export default function App() {
       <div className="max-w-7xl mx-auto p-6 space-y-6">
         <header className="text-center space-y-2 py-8">
           <h1 className="text-4xl font-bold text-slate-900">Listener's Choice Music Royalty Engine</h1>
-          <p className="text-lg text-slate-600">Where the fans decide how their monthly subscription fees support the music they love</p>
+          <p className="text-lg text-slate-600">Where billions of fans decide how their monthly subscription fees support the music they love</p>
 
           <div className="flex gap-4 justify-center items-start mt-8">
             <a
